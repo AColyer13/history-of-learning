@@ -4,6 +4,16 @@ A minimal Next.js skeleton for a site about how humans have learned and been tau
 
 The app is a skeleton. The home page has a title and a short intro placeholder. Working sections will be added later. Source notes for the topic live in [`research/`](research/).
 
+## GitHub Pages
+
+A zero-dependency static reading room is built from the research record:
+
+```bash
+node scripts/build.js
+```
+
+That writes `_site/` with hash routing (`#/...`) so the same files work under `https://acolyer13.github.io/history-of-learning/`. The Pages workflow builds on every pull request and deploys from `main`.
+
 ## Stack
 
 - Next.js (App Router)
